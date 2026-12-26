@@ -101,7 +101,8 @@ func main() {
 ```
 
 ```sh
-$ go run ./examples/<your-example>
+$ cd examples/<your-example>
+$ go run .
 ```
 
 ## Using the repository from source
